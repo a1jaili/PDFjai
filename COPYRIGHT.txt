@@ -1,0 +1,8 @@
+PDFJai — Copyright and attribution
+
+Created by Aljaili Abdulqadir Siddiq.
+Copyright © 2026 Aljaili Abdulqadir Siddiq.
+
+PDFJai is designed as a free, local-first PDF workspace. This notice applies to the original PDFJai project materials to the extent that they are protected by copyright. Third-party software and components remain subject to their respective licenses and copyright notices. See THIRD_PARTY_NOTICES.txt for details.
+
+This creator credit is not a cryptographic digital signature or a Windows publisher certificate.

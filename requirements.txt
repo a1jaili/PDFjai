@@ -1,0 +1,5 @@
+pypdf[crypto]==5.9.0
+pypdfium2==5.8.0
+Pillow==12.3.0
+
+tkinterdnd2==0.4.4.1
